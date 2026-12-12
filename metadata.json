@@ -1,0 +1,8 @@
+{
+  "name": "LabFix — Computer Lab Issue & Maintenance System",
+  "description": "University computer lab issue reporting, QR workstation identification, department administration dashboard, and technician maintenance workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
